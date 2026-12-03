@@ -1,44 +1,11 @@
 {
-  "mira_version": "1.2.1",
-  "roblox_version": "0.748.0.7481526",
-  "built": "2026-12-01T10:46:05Z",
+  "mira_version": "1.3.0",
+  "roblox_version": "0.749.0.7491426",
+  "built": "2026-12-03T19:30:09Z",
   "zip": "mira.zip",
-  "size": 40035573,
-  "sha256": "9cf8aa5d1b68bb353a66b17e3de43858694ff4aed018df89b1e0aceef0cde021",
+  "size": 40068692,
+  "sha256": "030a64231d2b2f0e5139b0a7a96da67ee6f52b25b6a1b903776525ef99b64203",
   "setup": "MiraSetup.exe",
   "setup_size": 943104,
-  "setup_sha256": "bec2ed07ddc98ae374ff1985ad183803807273dc1b10ab5cc60642da82a7ffbc",
-  "changelog": [
-  {
-    "version": "1.2.1",
-    "notes": [
-      "changelog opens on the first launch after an update"
-    ]
-  },
-  {
-    "version": "1.2.0",
-    "notes": [
-      "decompile and getscriptsource",
-      "searchscripts and dumpinstance",
-      "fixed cache.invalidate after cache.replace",
-      "monaco is off by default and no longer steals focus",
-      "changelog in settings",
-      "major.minor.patch versions"
-    ]
-  },
-  {
-    "version": "1.1.0",
-    "notes": [
-      "monaco editor",
-      "update prompt",
-      "new installer"
-    ]
-  },
-  {
-    "version": "1.0.0",
-    "notes": [
-      "first release"
-    ]
-  }
-]
+  "setup_sha256": "7470568d98624c5ec40ed5c7e6a8d9ba43c5db4093d3e9cc5da2cb2b70e38d33"
 }
