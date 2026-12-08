@@ -1,11 +1,11 @@
 {
   "mira_version": "1.3.0",
   "roblox_version": "0.749.0.7491426",
-  "built": "2026-12-06T18:48:43Z",
+  "built": "2026-12-08T07:15:28Z",
   "zip": "mira.zip",
-  "size": 40071400,
-  "sha256": "8daeb0e6b43261e094c1b644d5ff35118e139d51ad0592afe39418516b851895",
+  "size": 40160304,
+  "sha256": "bebf3ef3ab83af9717b9afa5b50e9a4f910f36663475dfc4e37f4e1b50e0575a",
   "setup": "MiraSetup.exe",
-  "setup_size": 960512,
-  "setup_sha256": "f3d1700829763c05eb45035ddc40cce7b29321a26ac14fd38f9cb6bd9259712e"
+  "setup_size": 961536,
+  "setup_sha256": "7ca2955dc40bf2356d02ea951b040a17508edeba08b6ad1fb0636f074753eb90"
 }
